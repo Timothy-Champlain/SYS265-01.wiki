@@ -1,3 +1,5 @@
 Welcome to the SYS265-01 wiki!
 
-*[[Lab-01 Setup]]
+*[[Lab-00 Setup]]
+
+*[[Lab-01 Pre-lab notes]] 
