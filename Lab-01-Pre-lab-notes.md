@@ -1,0 +1,1 @@
+Network monitoring is proactively managing resources connected to your network and not waiting for problems. Systems can be queried about their general health (CPU utilization, Disk utilization and status, temperature, memory, etc.)
