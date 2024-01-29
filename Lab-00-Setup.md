@@ -1,3 +1,6 @@
+## General Lab
+Refer here for general notes: https://github.com/Timothy-Champlain/SYS-255--SEC-260/wiki/SYS255-Lab01
+
 ## Commands
 Start powershell will launch powershell from command line
 
