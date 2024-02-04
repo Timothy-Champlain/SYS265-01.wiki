@@ -3,3 +3,5 @@ Welcome to the SYS265-01 wiki!
 *[[Lab-00 Setup]]
 
 *[[Lab-01 Pre-lab notes]] 
+
+*[[Lab-01 Network Management]]
