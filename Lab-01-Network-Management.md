@@ -6,7 +6,11 @@ After this we will go to nmon01 (ensuring it is connected to LAN). Our IP for th
 
 ### Install snmp server
 Next, we will remote into web01 and run a yum install for both net-snmp-utils and net-snmp. Do not try this from web01 itself, it will not work. run cd /etc/snmp, and send an ls command (from here on out everything needs sudo). We will copy the config file with `cp snmpd.conf snmpd.conf.backup`, and empty the original file with `truncate -s 0 snmpd.conf`. Next we will open the file and edit it with vi (there are issues with nano). Write in the file 
+
 `com2sec myNetwork 10.0.5.0/24 SYS 265
+
 group myROGroup v2c myNetwork
+
 view all included .1 80
+
 access myROGroup "" any noauth exact all none none`
