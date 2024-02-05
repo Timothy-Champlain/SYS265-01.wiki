@@ -9,4 +9,4 @@ APIPA (169.254.x.x) prevents sconfig from changing network, have to change it th
 
 Make sure after adding mgmt-01 to the domain, log into administrator@(name).local
 
-PTR records not showing up in Get-DnsServerResource Record. 
+PTR records not showing up in Get-DnsServerResource Record. Solution was to change -zonename to 5.0.10.in-addr.arpa
