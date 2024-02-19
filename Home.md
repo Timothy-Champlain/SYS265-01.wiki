@@ -7,3 +7,5 @@ Welcome to the SYS265-01 wiki!
 *[[Lab-01 Network Management]]
 
 *[[Lab-02 Docker Lab]]
+
+*[[Lab-02.5 Docker Project]]
