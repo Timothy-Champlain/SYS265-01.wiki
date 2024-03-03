@@ -9,3 +9,18 @@ On the management box, go to [this download link](git-scm.com/download/win) and 
 Like before, we will need to install git. Just follow [these](https://www.digitalocean.com/community/tutorials/how-to-install-git-on-centos-7) instructions. We must clone the repository, same as before. Next run `mkdir -p linux/{public-keys,centos7}`. In the linux folder, run `sudo vi centos7/secure-ssh.sh`. You will add the following lines:
 `#secure-ssh.sh`
 `#author (username)`
+`#creates a new ssh user using the $l parameter`
+`#adds a public key from the local repo or curled from the remote repo`
+`#removes roots ability to ssh in`
+`echo "ALL YOUR CODE GOES HERE"`
+
+We will be coming back to this file later, but for now push up to github. Now, while in ./linux/public-keys, run `ssh-keygen -t rsa -C "sys265"`. Press enter three times, then run `cp ~/.ssh/id_RSA.pub .`. Add commit and push. Now, in docker, sync your repo again. We will edit the sh script from earlier, replacing `echo "ALL YOUR CODE GOES HERE"` with the following (because of the weird way I did things, I moved the file into the main repo, so the code is written with that in mind):
+
+`sudo useradd -m -d /home/sys256 -s /bin/bash sys265`
+`sudo mkdir /home/sys265/.ssh`
+`sudo cp linux/public-keys/id_rsa.pub /home/sys265/.ssh/authorized_keys`
+`sudo chmod 700 /home/sys265/.ssh`
+`sudo chmod 600 /home/sys265/.ssh/authorized_keys`
+`sudo chown -R sys265:sys265 /home/sys265/.ssh`
+
+This should create a new user sys265 on your docker01 box that should be able to log in without a password from web01. 
