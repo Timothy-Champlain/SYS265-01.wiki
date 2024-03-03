@@ -4,4 +4,8 @@ First, we need to install git on docker01. Fortunately for us, git was already i
 
 Next, we will make a readme file. Run `echo "docker01 configuration" >> README.md` while in the docker01 folder and then push it up to github. Remember, any files deleted locally can be recalled by running git checkout. Run `rm README.md` to remove the readme file, then `git checkout .`. This will bring back the deleted file. 
 ## Install git on windows
-On the management box, go to [this download link](git-scm.com/download/win) and download the 64-bit git for windows, installing using the defaults. Start git bash (look it up in the search window), and then run git clone like with docker. On the bright side, you can log in with your normal password here. In your main repo directory, 
+On the management box, go to [this download link](git-scm.com/download/win) and download the 64-bit git for windows, installing using the defaults. Start git bash (look it up in the search window), and then run git clone like with docker. On the bright side, you can log in with your normal password here. In your main repo directory, make a new directory called mgmt01. We will now make a readme file which tells contains the hostname. We can achieve this with `echo $HOSTNAME >> README.md`. Run `cat README.md` to make sure it worked, and push it up. Now, the docker local repo is out of sync with windows. We can fix this by going into docker and running git pull. 
+## Git on web01
+Like before, we will need to install git. Just follow [these](https://www.digitalocean.com/community/tutorials/how-to-install-git-on-centos-7) instructions. We must clone the repository, same as before. Next run `mkdir -p linux/{public-keys,centos7}`. In the linux folder, run `sudo vi centos7/secure-ssh.sh`. You will add the following lines:
+`#secure-ssh.sh`
+`#author (username)`
