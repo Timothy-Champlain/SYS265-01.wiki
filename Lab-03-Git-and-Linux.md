@@ -1,0 +1,2 @@
+# The Lab
+First, we need to install git on docker01. Fortunately for us, git was already installed. from our `/home/(username)` directory, run `git clone https://github.com/(your git user)/(your git repo)`. In our case, this is `git clone https://github.com/Timothy-Champlain/SYS265-01`. We will need to input the username and password. If the password fails to go in (it probably will lol), you will need to create a new key in github to get in. Remember to write it down somewhere, you're going to be using this a lot (pain). Next, 
