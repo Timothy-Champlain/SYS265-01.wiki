@@ -1,5 +1,7 @@
 Welcome to the SYS265-01 wiki!
 
+IMPORTANT [THIS IS HOW YOU JOIN AD, I FORGOT TO WRITE IT ELSEWHERE](https://www.redhat.com/sysadmin/linux-active-directory)
+
 *[[Lab-00 Setup]]
 
 *[[Lab-01 Pre-lab notes]] 
