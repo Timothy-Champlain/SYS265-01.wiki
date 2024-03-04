@@ -1,0 +1,1 @@
+Right off the bat, we need to configure our three new machines. Change them all to LAN, take a snapshot and go. Nmtui, edit a connection, manual IPv4, show, addresses (10.0.5.90/24 for controller, 10.0.5.91/24 for ansible01, 10.0.5.92/24 for ansible02), firewall ip for the gateway (10.0.5.2), 
