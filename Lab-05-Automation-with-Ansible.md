@@ -14,3 +14,6 @@ We will now install Ansible Galaxy on our centos machine (ansible02). Run `ansib
 I wasn't able to do a passwordless ssh with rsa authentication. I have some guesses as to why. In a previous step, the `ssh-add -t 14400` command didn't give me output (in the example it asked for a password), so there's probably something missing there. I FORGOT TO MAKE THE SSH KEY
 
 Passwordless elevation failed, I'd bet anything it's because I messed up the /etc/sudoers.d/sys265 file. In fact, I needed to make in on all 3 boxes not just controller.
+
+# Commands:
+`auto windows update service = on` `reboot mgmt` `win`
