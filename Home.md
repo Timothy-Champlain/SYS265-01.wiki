@@ -15,3 +15,5 @@ IMPORTANT [THIS IS HOW YOU JOIN AD, I FORGOT TO WRITE IT ELSEWHERE](https://www.
 *[[Lab-03 Git and Linux]]
 
 *[[Lab-05 Automation with Ansible]]
+
+*[[Lab-06 AD and GPO]]
